@@ -1,0 +1,32 @@
+<ute>
+  <student>
+    <scode>S01</scode>
+    <sname>Nguyễn Hữu Phước</sname>
+    <class>XML01</class>
+    <address>Đà Nẵng</address>
+  </student>
+  <student>
+    <scode>S02</scode>
+    <sname>Nguyễn Thị Hằng</sname>
+    <class>XML01</class>
+    <address>Lai Châu</address>
+  </student>
+  <student>
+    <scode>S03</scode>
+    <sname>Ngô Thị Thùy Dung</sname>
+    <class>XML02</class>
+    <address>Quãng Trị</address>
+  </student>
+  <student>
+    <scode>S04</scode>
+    <sname>Huỳnh Phú Quốc</sname>
+    <class>XML02</class>
+    <address>Campuchia</address>
+  </student>
+  <student>
+    <scode>S05</scode>
+    <sname>Huỳnh Dũng </sname>
+    <class>XML03</class>
+    <address>Đà Nẵng</address>
+  </student>
+</ute>

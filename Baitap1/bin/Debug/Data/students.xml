@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ute>
+  <student>
+    <code>S01</code>
+    <name>Nguyen Huu Phuoc</name>
+    <class>216XML04</class>
+  </student>
+  <student>
+    <code>S02</code>
+    <name>Hoang Dinh Dat</name>
+    <class>216XML02</class>
+  </student>
+</ute>

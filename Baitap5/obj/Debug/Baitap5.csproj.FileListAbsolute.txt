@@ -1,0 +1,11 @@
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap5\obj\Debug\Baitap5.csproj.AssemblyReference.cache
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap5\obj\Debug\Baitap5.StudentManager.resources
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap5\obj\Debug\Baitap5.Properties.Resources.resources
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap5\obj\Debug\Baitap5.csproj.GenerateResource.cache
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap5\obj\Debug\Baitap5.csproj.CoreCompileInputs.cache
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap5\bin\Debug\Baitap5.exe.config
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap5\bin\Debug\Baitap5.exe
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap5\bin\Debug\Baitap5.pdb
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap5\obj\Debug\Baitap5.exe
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap5\obj\Debug\Baitap5.pdb
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap5\obj\Debug\Baitap5.exe.config

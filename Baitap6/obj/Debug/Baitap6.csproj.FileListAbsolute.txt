@@ -1,0 +1,11 @@
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap6\bin\Debug\Baitap6.exe.config
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap6\bin\Debug\Baitap6.exe
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap6\bin\Debug\Baitap6.pdb
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap6\obj\Debug\Baitap6.csproj.AssemblyReference.cache
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap6\obj\Debug\Baitap6.Form1.resources
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap6\obj\Debug\Baitap6.Properties.Resources.resources
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap6\obj\Debug\Baitap6.csproj.GenerateResource.cache
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap6\obj\Debug\Baitap6.csproj.CoreCompileInputs.cache
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap6\obj\Debug\Baitap6.exe
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap6\obj\Debug\Baitap6.pdb
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap6\obj\Debug\Baitap6.exe.config

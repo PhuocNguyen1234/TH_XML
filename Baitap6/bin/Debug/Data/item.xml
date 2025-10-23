@@ -1,0 +1,7 @@
+<items>
+  <item icode="I01" iname="Tivi Samsung"  rate="16" />
+  <item icode="I02" iname="Iphone X"      rate="17" />
+  <item icode="I03" iname="Máy giặt LG"   rate="18" />
+  <item icode="I04" iname="Máy điều hòa"  rate="19" />
+  <item icode="I05" iname="Máy ảnh Canon" rate="10" />
+</items>

@@ -1,0 +1,8 @@
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap1\bin\Debug\Baitap1.exe.config
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap1\bin\Debug\Baitap1.exe
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap1\bin\Debug\Baitap1.pdb
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap1\obj\Debug\Baitap1.csproj.AssemblyReference.cache
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap1\obj\Debug\Baitap1.csproj.CoreCompileInputs.cache
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap1\obj\Debug\Baitap1.exe
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap1\obj\Debug\Baitap1.pdb
+E:\UTE_Chuyen_nganh\Nam3\TH_Cong_nghe_XML\Baitap1\obj\Debug\Baitap1.exe.config
